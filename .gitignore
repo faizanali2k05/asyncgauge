@@ -7,3 +7,5 @@ dist/
 .pytest_cache/
 .mypy_cache/
 .pypirc
+
+.ruff_cache/
